@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Special Birthday</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<audio id="bgMusic" loop>
+  <source src="music/bg-music.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+
+<body>
+
+<!-- SCREEN 1 -->
+<div id="screen1" class="screen active">
+  <h1 id="typingText"></h1>
+</div>
+
+<!-- SCREEN 2 -->
+<div id="screen2" class="screen">
+  <h2 id="enterText"></h2>
+  <input type="text" id="nameInput" placeholder="Type here...">
+  <button onclick="checkName()">Enter</button>
+  <p id="error"></p>
+</div>
+
+<!-- SCREEN 3 : TREE BIRTHDAY -->
+<div id="screen3" class="screen tree-screen">
+  <div class="tree">
+    <div class="trunk"></div>
+    <div class="leaves"></div>
+  </div>
+  <h1 id="birthdayText" class="tree-text"></h1>
+</div>
+
+<!-- SCREEN 4 : IMAGES -->
+<div id="screen4" class="screen">
+  <div class="circle">
+    <img src="images/img1.jpg">
+    <img src="images/img2.jpg">
+    <img src="images/img3.jpg">
+     <img src="images/img4.jpg">
+  </div>
+</div>
+
+<!-- SCREEN 5 -->
+<div id="screen5" class="screen">
+  <h2 id="finalText"></h2>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
